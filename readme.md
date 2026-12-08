@@ -148,7 +148,7 @@ public Task VerifyPdf() =>
 [Test]
 public Task VerifyPdfStream()
 {
-    var stream = new MemoryStream(File.ReadAllBytes("sample.pdf"));
+    var stream = new MemoryStream(ProjectFiles.sample_pdf.ReadAllBytes());
     return Verify(stream, "pdf");
 }
 ```
@@ -287,7 +287,7 @@ public Task VerifyExcel() =>
 [Test]
 public Task VerifyExcelStream()
 {
-    var stream = new MemoryStream(File.ReadAllBytes("sample.xlsx"));
+    var stream = new MemoryStream(ProjectFiles.sample_xlsx.ReadAllBytes());
     return Verify(stream, "xlsx");
 }
 ```
@@ -413,7 +413,7 @@ public Task VerifyWord() =>
 [Test]
 public Task VerifyWordStream()
 {
-    var stream = new MemoryStream(File.ReadAllBytes("sample.docx"));
+    var stream = new MemoryStream(ProjectFiles.sample_docx.ReadAllBytes());
     return Verify(stream, "docx");
 }
 ```
@@ -549,7 +549,7 @@ public Task VerifyPowerPoint() =>
 [Test]
 public Task VerifyPowerPointStream()
 {
-    var stream = new MemoryStream(File.ReadAllBytes("sample.pptx"));
+    var stream = new MemoryStream(ProjectFiles.sample_pptx.ReadAllBytes());
     return Verify(stream, "pptx");
 }
 ```
