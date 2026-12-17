@@ -11,6 +11,7 @@ public static class ModuleInitializer
     [ModuleInitializer]
     public static void InitializeOther()
     {
+        VerifierSettings.AddExtraSettings(_ => _.OmitTrailingIndentSpace = true);
         var culture = new CultureInfo("en-AU");
         CultureInfo.DefaultThreadCurrentCulture = culture;
         CultureInfo.DefaultThreadCurrentUICulture = culture;
